@@ -4,7 +4,7 @@ Product_of_the_day
 
 The product_of_the_day.py script allows to capture the product of the day on the www.digitec.ch website. Everyday, a product has a discount and is pushed on the first page of the website.
 
-This script is not functional during Black Friday, Cyber Monday, or period of time when more than one product are offered with a discount and referenced on the main page of the website.
+**Important Note:** The website structure has changed significantly and now uses dynamic JavaScript rendering. The script attempts to extract basic information but may not work perfectly due to the modern web architecture.
 
 This script captures the date, brand, name of product, old price, new price, rest of the informations about the daily product (see csv file for exemple). 
 

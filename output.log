@@ -1,0 +1,13 @@
+/workspace/public-digitec/product_of_the_day/product_of_the_day.py:323: SyntaxWarning: invalid escape sequence '\.'
+  oprice = re.findall("[0-9]*\.[0-9][0-9]", l_splitted[1])
+/workspace/public-digitec/product_of_the_day/product_of_the_day.py:326: SyntaxWarning: invalid escape sequence '\.'
+  oprice = re.findall("[0-9]*\.[0-9][0-9]", l_splitted[0])
+1/4 We are starting the regex part of the script.
+02 avant branch
+branch A
+
+Traceback (most recent call last):
+  File "/workspace/public-digitec/product_of_the_day/product_of_the_day.py", line 329, in <module>
+    oprice = re.findall("[0-9]+", l_splitted[1])
+                                  ~~~~~~~~~~^^^
+IndexError: list index out of range
